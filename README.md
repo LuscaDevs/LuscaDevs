@@ -8,9 +8,7 @@
 
 💻 Backend Engineer focused on **Java ecosystem and distributed systems**
 
-🚀 Experienced with **workflow orchestration, microservices and cloud architectures**
-
-⚡ Interested in **performance testing, observability and scalable systems**
+🚀 Experienced with **microservices and cloud architectures**
 
 📚 Currently exploring:
 
