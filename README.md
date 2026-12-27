@@ -1,84 +1,51 @@
-# 👋 Hello, I'm Lucas Santos
+# Lucas Santos
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=58A6FF&size=28&center=true&vCenter=true&width=1000&lines=Backend+Engineer;Java+%7C+Spring+Boot+%7C+Cloud;Workflow+Orchestration+Specialist;Performance+Testing+Enthusiast)](https://git.io/typing-svg)
+**Senior Software Engineer | Distributed Systems, Integrations & Applied AI**
 
----
+Software engineer with 7 years at Bradesco, where I moved from business into technology and progressed from Junior to Senior Backend Engineer. I work on large-scale backend systems, integrations, software architecture and legacy modernization.
 
-## 👨‍💻 About Me
+Outside my day job, I build **Clothing AI**, an applied-AI platform for children's fashion teams. It combines deterministic product workflows with LLM-assisted design, catalog, technical-sheet and pricing processes.
 
-💻 Backend Engineer focused on **Java ecosystem and distributed systems**
+## What I work on
 
-🚀 Experienced with **microservices and cloud architectures**
+- Distributed systems and event-driven integrations
+- Backend architecture, APIs, messaging and data modeling
+- Legacy modernization with an emphasis on maintainability and low coupling
+- LLM applications, context engineering, RAG/CAG and agent workflows
+- Observability, performance and production reliability
 
-📚 Currently exploring:
+## Featured work
 
-- Advanced **Spring Boot architectures**
-- **Workflow orchestration engines**
-- **Performance engineering**
-- **Cloud-native systems**
+### Clothing AI
 
----
+An AI-assisted platform for children's fashion, built with **Python/FastAPI**, **Next.js/TypeScript** and **Google Gemini**. The system combines cached-context LLM workflows with deterministic modules for pricing, inventory, nesting and Brazilian sizing rules.
 
-# 🚀 Tech Stack
+The product repositories are private while the platform is being validated with a real children's clothing operation and prepared for use by additional companies.
 
-### Backend
+### [Journey Orchestrator](https://github.com/LuscaDevs/journey-orchestrator)
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![JAX-RS](https://img.shields.io/badge/JAX--RS-00599C?style=flat)
+A business-agnostic orchestration engine for configurable product journeys, modeled as a state machine. Built with **Java 21**, **Spring Boot**, **MongoDB** and an **OpenAPI-first** contract.
 
----
+Highlights include hexagonal architecture, conditional transitions, transition-history auditing, structured observability, RFC 9457 error responses and end-to-end tests with Testcontainers.
 
-### Databases & Search
+### [Clothing AI Agent Harness](https://github.com/LuscaDevs/clothing-ai-agent-harness)
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white)
+A progressive-context harness for specialized development agents, separating product ownership, architecture, implementation and independent QA review. It defines modular rules and skills for cross-repository contracts, ADRs, delivery governance and token-efficient context loading.
 
----
+## Tech stack
 
-### DevOps & Tools
+**Backend:** Java, Spring Boot, Python, FastAPI  
+**Frontend:** TypeScript, React, Next.js  
+**Data & search:** PostgreSQL, MongoDB, Elasticsearch  
+**Platform:** Docker, Kubernetes, GitHub Actions, Linux  
+**AI:** Google Gemini, LLMs, RAG/CAG, context engineering, agent workflows  
+**Engineering:** APIs, messaging, observability, performance testing, JMeter
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHubActions-2088FF?style=flat&logo=github-actions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+## Engineering approach
 
----
+I favor simple, sustainable systems with clear boundaries, explicit contracts and evidence-based validation. Architecture decisions should be justified by operational constraints, cost and maintainability—not by trend adoption.
 
-### Testing & Performance
+## Connect
 
-![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat)
-![Performance Testing](https://img.shields.io/badge/Performance%20Testing-orange)
-
----
-
-# 🔥 Commit Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=LuscaDevs&theme=tokyonight)
-
----
-
-# 📈 Contribution Graph
-
-![activity graph](https://github-readme-activity-graph.vercel.app/graph?username=LuscaDevs&theme=tokyo-night)
-
----
-
-# 🧠 Main Interests
-
-✔ Backend Architecture  
-✔ Workflow Orchestration  
-✔ Microservices  
-✔ Performance Engineering  
-✔ Distributed Systems  
-
----
-
-# 📫 Connect with me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/lucas-santos-b49785139/)
-
----
-
-![](https://komarev.com/ghpvc/?username=LuscaDevs&color=blue)
+- [LinkedIn](https://www.linkedin.com/in/lucas-santos-b49785139/)
+- Recife, Brazil
