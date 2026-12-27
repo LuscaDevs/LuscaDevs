@@ -2,6 +2,8 @@
 
 **Senior Software Engineer | Distributed Systems, Integrations & Applied AI**
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=58A6FF&size=28&center=true&vCenter=true&width=1000&lines=Senior+Software+Engineer;Distributed+Systems+%26+Integrations;Legacy+Modernization;Applied+AI+%26+Agent+Workflows)](https://git.io/typing-svg)
+
 Software engineer with 7 years at Bradesco, where I moved from business into technology and progressed from Junior to Senior Backend Engineer. I work on large-scale backend systems, integrations, software architecture and legacy modernization.
 
 Outside my day job, I build **Clothing AI**, an applied-AI platform for children's fashion teams. It combines deterministic product workflows with LLM-assisted design, catalog, technical-sheet and pricing processes.
@@ -45,7 +47,15 @@ A progressive-context harness for specialized development agents, separating pro
 
 I favor simple, sustainable systems with clear boundaries, explicit contracts and evidence-based validation. Architecture decisions should be justified by operational constraints, cost and maintainability—not by trend adoption.
 
+## GitHub activity
+
+![GitHub Streak](https://streak-stats.demolab.com?user=LuscaDevs&theme=tokyonight)
+
+![GitHub contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=LuscaDevs&theme=tokyo-night)
+
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/lucas-santos-b49785139/)
 - Recife, Brazil
+
+![](https://komarev.com/ghpvc/?username=LuscaDevs&color=blue)
